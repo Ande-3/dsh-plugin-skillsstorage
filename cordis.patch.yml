@@ -1,0 +1,4 @@
+# dsh-skills-hub — self-contained Skills organizer bundle.
+- insert:
+    - id: skills-hub
+      name: 'dsh-skills-hub'

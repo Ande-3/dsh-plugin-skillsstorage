@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skills organizer",
+    "description": "The Skills page behind the sidebar: collect skills from the global layer and every mode, then search, favorite, group, tag, annotate and preview their instructions. Create a guided local skill or import SKILL.md and complete skill folders. Local user skills can be switched off/on or uninstalled into a recoverable recycle bin that supports restore and confirmed permanent deletion. Built-in, plugin and project skills stay read-only. Organization and recycle-bin data stay on this machine."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "dsh-skills-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Skills 收纳区：汇总所有预设可见的技能，提供搜索、收藏、分组、标签、备注、详情预览与本地技能启停。",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/core.test.mjs && node test/authoring.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "license": "MIT"
+}
