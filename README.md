@@ -61,6 +61,8 @@ node test/authoring.test.mjs
 
 测试只使用系统临时目录，不读写真实的技能或整理数据。当前共 23 项自动化测试：14 项发现/整理/启停/HTTP 核心测试，9 项表单校验、导入、回收站与工具/HTTP 一致性测试。安装到当前 profile 使用 DSH 的插件管理（本机目录作为 bundle 安装）；安装后刷新页面或重新打开 Desktop 即可在侧边栏看到「技能」。
 
+## 收录声明
+本项目授权 [DSH Plugin]（https://dsh-plugin.org/zh）收录本仓库，并在该站展示插件信息.
 ---
 
 # English
